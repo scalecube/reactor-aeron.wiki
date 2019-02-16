@@ -1,9 +1,9 @@
 Welcome to the reactor-aeron wiki!
 
 
-benchmarks c5.xlarge (local)
+benchmarks c5.xlarge (local - loop-back)
 
-reactor-netty: 
+throughput reactor-netty: 
 -----------
 
 ```
@@ -11,7 +11,7 @@ reactor-netty:
 2048 bytes : 898571.9 msgs/sec, 1755.025 MB/sec, totals 81847697 messages 159858 MB payloads
 ```
 
-reactor-aeron: 
+throughput reactor-aeron: 
 -----------
 
 ```
@@ -19,7 +19,7 @@ reactor-aeron:
 2048 bytes : 631396.6 msgs/sec, 1233.196 MB/sec, totals 88939300 messages 173709 MB payloads
 ```
 
-pure-aeron:
+throughput pure-aeron:
 -----------
 ```
 1024 bytes : 1251978 msgs/sec, 1222.634 MB/sec, totals 66758731 messages 65194 MB payloads
