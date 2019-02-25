@@ -2,7 +2,7 @@ Welcome to the reactor-aeron wiki!
 
 2/2019
 
-benchmarks c5.xlarge (local - loop-back) (zero customizations for OS)
+benchmarks c5.xlarge (local - loop-back, zero customizations for OS)
 
 | latency (microsecs) | reactor-netty | reactor-aeron | pure-aeron |
 |:---      | :---          | :---          | :---       |
