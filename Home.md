@@ -20,3 +20,7 @@ benchmarks c5.xlarge (local - loop-back; zero customizations for OS; N x M notat
 | 512b | 1.4M | 2.3M | 2.5M |
 | 1024b | 1M | 1.2M | 1.2M |
 | 2048b | 890K | 620K | 650K |
+
+
+https://plot.ly/~ronenhamias/15.embed
+https://plot.ly/~ronenhamias/17.embed
