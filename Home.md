@@ -21,6 +21,8 @@ benchmarks c5.xlarge (local - loop-back; zero customizations for OS; N x M notat
 | 1024b | 1M | 1.2M | 1.2M |
 | 2048b | 890K | 620K | 650K |
 
-
+Throughput:
 https://plot.ly/~ronenhamias/15.embed
+
+Latency:
 https://plot.ly/~ronenhamias/17.embed
